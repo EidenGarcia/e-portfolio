@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" width="120" height="80">
+<path d="M60 30v14M15 58V44h90v14M45 44v14M75 44v14" fill="none" stroke="#6a8b82" stroke-width="2.5"/>
+<rect x="38" y="4" width="44" height="27" rx="4" fill="#12362f"/>
+<text x="60" y="23" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#fff">ICS</text>
+<g fill="#1b5a4a"><rect x="3" y="57" width="24" height="19" rx="3"/><rect x="33" y="57" width="24" height="19" rx="3"/><rect x="63" y="57" width="24" height="19" rx="3"/><rect x="93" y="57" width="24" height="19" rx="3"/></g>
+</svg>
