@@ -4,85 +4,113 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Eiden Garcia — Electrical Engineer &amp; Grid Automation</title>
+  <meta name="description" content="Electrical engineer improving grid reliability, automation and resilience across Puerto Rico." />
+  <meta name="theme-color" content="#12362f" />
+  <link rel="canonical" href="https://eidenogarcia.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Eiden Garcia — Electrical Engineer &amp; Grid Automation" />
+  <meta property="og:description" content="Electrical engineer improving grid reliability, automation and resilience across Puerto Rico." />
+  <meta property="og:url" content="https://eidenogarcia.com/" />
+  <meta property="og:image" content="https://eidenogarcia.com/assets/profile.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Home">
-        <div class="brand-mark"><span class="brand-mark-text">EG</span></div>
+      <a class="brand" href="index.html" aria-label="Eiden Garcia, home">
+        <span class="brand-mark" aria-hidden="true">EG</span>
         <span class="brand-title">Eiden Garcia</span>
       </a>
-      <button class="nav-toggle-label" id="nav-toggle"
-        aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <button class="nav-toggle" id="nav-toggle" type="button"
+        aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav" id="primary-nav" aria-label="Primary">
-        <a class="nav-link is-active" href="index.html">About</a>
-        <a class="nav-link " href="pages/education.html">Education</a>
-        <details class="nav-details">
-          <summary class="nav-link ">Experience ▾</summary>
-          <div class="nav-dropdown">
-            <a class="nav-dropdown-link " href="pages/experience-professional.html">Professional</a>
-            <a class="nav-dropdown-link " href="pages/experience-academic.html">Academic</a>
-            <a class="nav-dropdown-link " href="pages/experience-publications.html">Publications</a>
+        <a class="nav-link is-active" aria-current="page" href="index.html">About</a>
+        <div class="nav-group">
+          <button class="nav-link" id="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-links">Experience <span class="chev" aria-hidden="true"></span></button>
+          <div class="nav-sub" id="exp-links">
+            <a class="nav-link" href="pages/experience-professional.html">Professional</a>
+            <a class="nav-link" href="pages/experience-academic.html">Academic</a>
+            <a class="nav-link" href="pages/experience-publications.html">Publications</a>
           </div>
-        </details>
-        <a class="nav-link " href="pages/awards.html">Awards</a>
-        <a class="nav-link " href="pages/certifications.html">Certifications</a>
-        <a class="nav-link " href="pages/organizations.html">Organizations</a>
+        </div>
+        <a class="nav-link" href="pages/education.html">Education</a>
+        <a class="nav-link" href="pages/certifications.html">Certifications</a>
+        <a class="nav-link" href="pages/organizations.html">Organizations</a>
       </nav>
     </div>
   </header>
 
   <main id="main" class="container">
-    <section class="page-head">
-      <p class="page-eyebrow">ePortfolio</p>
-      <h1 class="page-title">Eiden O. Garcia Torres</h1>
-    </section>
-
-    <section class="card hero">
-      <div class="hero-grid">
-        <figure class="profile">
-          <img src="assets/profile.jpg" alt="Portrait of Eiden O. Garcia Torres" />
-        </figure>
-        <div class="hero-content">
-          <p class="hero-role"><strong>B.S. Electrical Engineering</strong> · Grid Automation &amp; Reliability</p>
-          <div class="skill-tags">
+    <section class="hero">
+      <div class="hero-id">
+        <img class="hero-photo" src="assets/profile.webp" alt="Portrait of Eiden O. Garcia Torres" width="479" height="480" />
+        <div>
+          <h1 class="page-title">Eiden O. Garcia Torres</h1>
+          <p class="hero-role">B.S. Electrical Engineering<br />Grid Automation &amp; Reliability</p>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/eidenogarcia/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="mailto:eiden.garciatorres@gmail.com">Email me</a>
+      </div>
+      <div class="skill-tags">
             <span class="skill-tag">Synergi Electric</span>
             <span class="skill-tag">Power BI</span>
             <span class="skill-tag">Python</span>
             <span class="skill-tag">GIS</span>
             <span class="skill-tag">SAIDI / SAIFI</span>
             <span class="skill-tag">Protection Coordination</span>
-          </div>
-          <h2 class="section-title">About Me</h2>
-          <p>My work focuses on improving grid reliability, automation, and resilience across Puerto Rico by combining field execution with data-driven engineering. I support the commissioning and optimization of Grid Automation devices and develop analytical workflows to evaluate performance, quantify reliability impacts, and inform cost-benefit decisions.</p>
-          <p>I'm especially interested in bridging field operations, protection coordination, and analytics to deliver practical solutions that improve customer outcomes and strengthen system performance.</p>
-          <div class="cta-row">
-            <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">↓ Resume (PDF)</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/eidenogarcia/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          </div>
-        </div>
       </div>
     </section>
 
-    <section class="card">
+    <section class="home-section">
+      <h2 class="section-title">About me</h2>
+      <div>
+        <p>My work focuses on improving grid reliability, automation, and resilience across Puerto Rico by combining field execution with data-driven engineering. I support the commissioning and optimization of Grid Automation devices and develop analytical workflows to evaluate performance, quantify reliability impacts, and inform cost-benefit decisions.</p>
+        <p>I'm especially interested in bridging field operations, protection coordination, and analytics to deliver practical solutions that improve customer outcomes and strengthen system performance.</p>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <h2 class="section-title">Results</h2>
+      <div>
+        <ul class="stats">
+          <li><strong>100,500</strong><span>customers reached by reliability recommendations across 67 feeders</span></li>
+          <li><strong>80+</strong><span>protection coordination studies completed</span></li>
+          <li><strong>25%</strong><span>estimated SAIDI improvement, FY25 recloser analysis</span></li>
+          <li><strong>23%</strong><span>estimated SAIFI reduction, FY25 recloser analysis</span></li>
+        </ul>
+        <p class="stats-note">From my current role at LUMA Energy. <a href="pages/experience-professional.html">See the full experience</a></p>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <h2 class="section-title">Explore</h2>
+      <ul class="explore">
+          <li><a href="pages/experience-professional.html"><span><strong>Professional experience</strong><small>Reliability and protection at LUMA Energy</small></span></a></li>
+          <li><a href="pages/experience-academic.html"><span><strong>Academic experience</strong><small>Solar car, racing and robotics teams</small></span></a></li>
+          <li><a href="pages/experience-publications.html"><span><strong>Publications</strong><small>CIGRE 2026 paper on grid modernization, and more</small></span></a></li>
+          <li><a href="pages/education.html"><span><strong>Education</strong><small>Electrical Engineering, UPR Mayagüez</small></span></a></li>
+          <li><a href="pages/certifications.html"><span><strong>Certifications</strong><small>FEMA ICS and CITI Program</small></span></a></li>
+          <li><a href="pages/organizations.html"><span><strong>Organizations</strong><small>IEEE PES, BLUETIDE, CECIA and more</small></span></a></li>
+      </ul>
+    </section>
+
+    <section class="home-section">
       <h2 class="section-title">Contact</h2>
       <ul class="contact-list">
-        <li>
-          <span class="label">Email</span>
-          <a href="mailto:eiden.garciatorres@gmail.com">eiden.garciatorres@gmail.com</a>
-        </li>
-        <li>
-          <span class="label">LinkedIn</span>
-          <a href="https://www.linkedin.com/in/eidenogarcia/" target="_blank" rel="noopener">linkedin.com/in/eidenogarcia</a>
-        </li>
+        <li><a href="mailto:eiden.garciatorres@gmail.com">eiden.garciatorres@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/eidenogarcia/" target="_blank" rel="noopener">linkedin.com/in/eidenogarcia</a></li>
       </ul>
     </section>
 
@@ -91,37 +119,5 @@
       <small>Electrical Engineer · Puerto Rico</small>
     </footer>
   </main>
-
-  <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('.year').forEach(function(el) {
-      el.textContent = new Date().getFullYear();
-    });
-    var btn = document.getElementById('nav-toggle');
-    var nav = document.getElementById('primary-nav');
-    if (!btn || !nav) return;
-    function closeNav() {
-      nav.classList.remove('is-open');
-      btn.setAttribute('aria-expanded', 'false');
-      btn.querySelectorAll('span').forEach(function(s) { s.style.transform = ''; s.style.opacity = ''; });
-    }
-    btn.addEventListener('click', function(e) {
-      e.stopPropagation();
-      var isOpen = nav.classList.toggle('is-open');
-      btn.setAttribute('aria-expanded', String(isOpen));
-      btn.querySelectorAll('span').forEach(function(s, i) {
-        if (isOpen) {
-          if (i === 0) s.style.transform = 'translateY(7px) rotate(45deg)';
-          if (i === 1) s.style.opacity = '0';
-          if (i === 2) s.style.transform = 'translateY(-7px) rotate(-45deg)';
-        } else { s.style.transform = ''; s.style.opacity = ''; }
-      });
-    });
-    nav.querySelectorAll('a').forEach(function(link) { link.addEventListener('click', closeNav); });
-    document.addEventListener('click', function(e) {
-      if (!nav.contains(e.target) && !btn.contains(e.target)) closeNav();
-    });
-  });
-</script>
 </body>
 </html>

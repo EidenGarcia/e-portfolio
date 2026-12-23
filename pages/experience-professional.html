@@ -4,114 +4,45 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Professional Experience — Eiden Garcia</title>
+  <meta name="description" content="Grid reliability, protection coordination and automation work by Eiden O. Garcia Torres at LUMA Energy in Puerto Rico." />
+  <meta name="theme-color" content="#12362f" />
+  <link rel="canonical" href="https://eidenogarcia.com/pages/experience-professional.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Professional Experience — Eiden Garcia" />
+  <meta property="og:description" content="Grid reliability, protection coordination and automation work by Eiden O. Garcia Torres at LUMA Energy in Puerto Rico." />
+  <meta property="og:url" content="https://eidenogarcia.com/pages/experience-professional.html" />
+  <meta property="og:image" content="https://eidenogarcia.com/assets/profile.jpg" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
-
-  <!-- Page-scoped overrides: horizontal card layout -->
-  <style>
-    .prof-list {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .prof-card {
-      background: var(--card);
-      border: 1px solid rgba(126,232,194,0.10);
-      border-radius: var(--r-lg);
-      overflow: hidden;
-      display: flex;
-      flex-direction: row;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .prof-card:hover {
-      border-color: var(--border);
-      transform: translateY(-2px);
-    }
-
-    /* Left: fixed-width image panel */
-    .prof-img-wrap {
-      flex-shrink: 0;
-      width: 260px;
-      overflow: hidden;
-      position: relative;
-    }
-    .prof-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    /* Right: content panel */
-    .prof-body {
-      flex: 1;
-      padding: 28px 30px;
-      min-width: 0;
-    }
-
-    .prof-title {
-      font-family: var(--font-d);
-      font-size: 22px;
-      font-weight: 400;
-      color: var(--ink);
-      margin-bottom: 8px;
-      line-height: 1.2;
-    }
-
-    .prof-meta {
-      font-family: var(--font-m);
-      font-size: 12px;
-      color: var(--accent);
-      letter-spacing: 0.08em;
-      margin-bottom: 14px;
-      line-height: 1.6;
-    }
-
-    .prof-list-items {
-      padding-left: 18px;
-      color: rgba(255,255,255,0.80);
-    }
-    .prof-list-items li {
-      margin-bottom: 10px;
-      line-height: 1.55;
-      font-size: 14.5px;
-    }
-
-    /* Responsive: stack on tablet/mobile */
-    @media (max-width: 780px) {
-      .prof-card { flex-direction: column; }
-      .prof-img-wrap { width: 100%; height: 200px; }
-      .prof-body { padding: 20px; }
-    }
-  </style>
+  <script src="../site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
+
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="../index.html" aria-label="Home">
-        <div class="brand-mark"><span class="brand-mark-text">EG</span></div>
+      <a class="brand" href="../index.html" aria-label="Eiden Garcia, home">
+        <span class="brand-mark" aria-hidden="true">EG</span>
         <span class="brand-title">Eiden Garcia</span>
       </a>
-      <button class="nav-toggle-label" id="nav-toggle"
-        aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <button class="nav-toggle" id="nav-toggle" type="button"
+        aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav" id="primary-nav" aria-label="Primary">
         <a class="nav-link" href="../index.html">About</a>
-        <a class="nav-link" href="education.html">Education</a>
-        <details class="nav-details" open>
-          <summary class="nav-link is-active">Experience ▾</summary>
-          <div class="nav-dropdown">
-            <a class="nav-dropdown-link is-active" href="experience-professional.html">Professional</a>
-            <a class="nav-dropdown-link" href="experience-academic.html">Academic</a>
-            <a class="nav-dropdown-link" href="experience-publications.html">Publications</a>
+        <div class="nav-group">
+          <button class="nav-link is-active" id="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-links">Experience <span class="chev" aria-hidden="true"></span></button>
+          <div class="nav-sub" id="exp-links">
+            <a class="nav-link is-active" aria-current="page" href="experience-professional.html">Professional</a>
+            <a class="nav-link" href="experience-academic.html">Academic</a>
+            <a class="nav-link" href="experience-publications.html">Publications</a>
           </div>
-        </details>
-        <a class="nav-link" href="awards.html">Awards</a>
+        </div>
+        <a class="nav-link" href="education.html">Education</a>
         <a class="nav-link" href="certifications.html">Certifications</a>
         <a class="nav-link" href="organizations.html">Organizations</a>
       </nav>
@@ -119,110 +50,81 @@
   </header>
 
   <main id="main" class="container">
-    <section class="page-head">
-      <p class="page-eyebrow">ePortfolio</p>
+    <div class="page-head">
       <h1 class="page-title">Professional Experience</h1>
-    </section>
+    </div>
+    <nav class="tabs" aria-label="Experience sections">
+      <a href="experience-professional.html" aria-current="page">Professional</a>
+      <a href="experience-academic.html">Academic</a>
+      <a href="experience-publications.html">Publications</a>
+    </nav>
 
-    <section class="card">
-      <div class="prof-list">
-
-        <!-- 1. Technical Specialist II -->
-        <article class="prof-card">
-          <div class="prof-img-wrap">
-            <img src="../assets/exp-tech2.jpg" alt="Technical Specialist II at LUMA Energy" />
-          </div>
-          <div class="prof-body">
-            <h2 class="prof-title">Technical Specialist II</h2>
-            <p class="prof-meta">
-              <strong>LUMA Energy</strong> · Engineering &amp; Asset Management<br>
+    <div class="stack">
+      <article class="card xp-card has-img">
+        <img class="xp-img" src="../assets/exp-tech2.webp" alt="Line crew in hard hats gathered around a utility pole during field work" width="900" height="1200" />
+        <div class="xp-body">
+          <h2 class="card-title">Technical Specialist II</h2>
+          <p class="meta">
+            <strong>LUMA Energy</strong> · Engineering &amp; Asset Management<br>
               Jan 2025 – Present · Santurce, PR
-            </p>
-            <ul class="prof-list-items">
-              <li>Serve as a member of the reliability and protection engineering team responsible for defining protection strategies and reliability-driven recommendations for Puerto Rico's distribution system.</li>
-              <li>Act as technical lead for the cFCI deployment program, defining methodologies, device model selection criteria, and deployment strategies for an island-wide rollout of devices.</li>
-              <li>Complete protection coordination studies using Synergi Electric and Excel-based TCC tools, ensuring device coordination and compliance with protection standards.</li>
-            </ul>
-          </div>
-        </article>
+          </p>
+          <ul class="bullets xp-list">
+            <li>Led cost-benefit-driven reliability analyses and field validations across <strong>67 distribution feeders</strong>, recommending and verifying automation devices impacting <strong>100,500 customers</strong>.</li>
+            <li>Led quarterly log reviews for over <strong>300 three-phase reclosers</strong> using Python, Excel, and Power BI, with reports showing an estimated <strong>25% SAIDI (CMI) improvement</strong> and <strong>23% SAIFI reduction</strong> for FY25.</li>
+            <li>Performed <strong>80+ protection coordination studies</strong> using Synergi Electric and Excel-based TCC tools, ensuring device coordination and compliance with protection standards.</li>
+            <li>Act as technical lead for the cFCI deployment program, defining methodologies, device model selection criteria, and deployment strategies for an island-wide rollout of devices.</li>
+            <li>Supported commissioning of <strong>6 three-phase reclosers</strong>, programming control modules, verifying protection settings, and validating readiness before energization.</li>
+            <li>Performed <strong>8+ event analyses</strong> for three-phase reclosers using Wavewin and Excel to identify root causes of events with critical reliability or safety impact.</li>
+            <li>Delivered <strong>4+ technical training sessions</strong> to over <strong>90 field personnel</strong> on the safe operation of IntelliRupter, TripSaver II, cFCI, and ABB recloser devices.</li>
+            <li>Led <strong>4+ internal workshops</strong> and developed <strong>6+ departmental guidelines</strong> and <strong>3+ analytical tools</strong> to standardize the reliability recommendation process.</li>
+            <li>Serve as a member of the reliability and protection engineering team responsible for defining protection strategies and reliability-driven recommendations for Puerto Rico's distribution system.</li>
+          </ul>
+        </div>
+      </article>
 
-        <!-- 2. Jr. Technical Specialist -->
-        <article class="prof-card">
-          <div class="prof-img-wrap">
-            <img src="../assets/exp-jr.jpg" alt="Jr. Technical Specialist at LUMA Energy" />
-          </div>
-          <div class="prof-body">
-            <h2 class="prof-title">Jr. Technical Specialist</h2>
-            <p class="prof-meta">
-              <strong>LUMA Energy</strong> · Engineering &amp; Asset Management<br>
+      <article class="card xp-card has-img">
+        <img class="xp-img" src="../assets/exp-jr.webp" alt="Bucket truck working on distribution equipment at the top of a pole" width="900" height="1200" loading="lazy" />
+        <div class="xp-body">
+          <h2 class="card-title">Jr. Technical Specialist</h2>
+          <p class="meta">
+            <strong>LUMA Energy</strong> · Engineering &amp; Asset Management<br>
               Jan 2023 – Jan 2025 · San Sebastián, PR
-            </p>
-            <ul class="prof-list-items">
-              <li>Performed reliability and protection studies on distribution feeders to support grid modernization initiatives and improve automation readiness.</li>
-              <li>Executed preliminary coordination and load flow analyses using Synergi Electric and Excel, improving protection accuracy and constructability of recommended solutions.</li>
-              <li>Managed configuration and supported maintenance activities for automation devices, including IntelliRupter and TripSaver units.</li>
-            </ul>
-          </div>
-        </article>
+          </p>
+          <ul class="bullets xp-list">
+            <li>Assessed construction feasibility across <strong>40+ distribution feeders</strong> impacting <strong>40,000+ customers</strong> in Puerto Rico.</li>
+            <li>Integrated CMI avoidance into Power BI, Excel, and Python analytics, contributing to an approximately <strong>10% CMI reduction</strong> through three-phase recloser analysis.</li>
+            <li>Built Power BI dashboards and trackers covering maintenance and data for <strong>400+ IntelliRupters, GridShields, and TripSavers</strong>.</li>
+            <li>Performed reliability and protection studies on distribution feeders to support grid modernization initiatives and improve automation readiness.</li>
+            <li>Executed preliminary coordination and load flow analyses using Synergi Electric and Excel, improving protection accuracy and constructability of recommended solutions.</li>
+            <li>Managed configuration, maintenance, and data acquisition for <strong>20+ S&amp;C devices</strong>, including IntelliRupter and TripSaver units.</li>
+            <li>Performed preliminary protection studies on <strong>10+ feeders</strong> and authored <strong>4+ internal guidelines</strong> for data acquisition and load studies.</li>
+            <li>Supported the Tropical Storm Ernesto response by tracking <strong>500+ damage points</strong> for the Mayagüez region.</li>
+          </ul>
+        </div>
+      </article>
 
-        <!-- 3. Co-op & Internship -->
-        <article class="prof-card">
-          <div class="prof-img-wrap">
-            <img src="../assets/exp-intern.jpg" alt="Co-op & Internship at LUMA Energy" />
-          </div>
-          <div class="prof-body">
-            <h2 class="prof-title">Co-op &amp; Internship</h2>
-            <p class="prof-meta">
-              <strong>LUMA Energy</strong> · Engineering &amp; Asset Management<br>
+      <article class="card xp-card has-img">
+        <img class="xp-img" src="../assets/exp-intern.webp" alt="Eiden in a hard hat and safety vest loading equipment into a vehicle" width="900" height="1200" loading="lazy" />
+        <div class="xp-body">
+          <h2 class="card-title">Co-op &amp; Internship</h2>
+          <p class="meta">
+            <strong>LUMA Energy</strong> · Engineering &amp; Asset Management<br>
               May 2022 – Jan 2023 · Santurce, PR
-            </p>
-            <ul class="prof-list-items">
-              <li>Verified automation and fuse placements using GIS and Excel, producing feasibility assessments and technical recommendations.</li>
-              <li>Supported commissioning and configuration of automation devices, improving field readiness and data accuracy.</li>
-              <li>Reviewed feeder models and recommendations for design consistency and correct siting of protection and automation devices.</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </section>
+          </p>
+          <ul class="bullets xp-list">
+            <li>Verified automation and fuse placements on <strong>15+ feeders</strong> using GIS and Excel, producing feasibility assessments and technical recommendations.</li>
+            <li>Configured IntelliRupters and supported field maintenance and commissioning of <strong>5+ S&amp;C units</strong>, improving field readiness and data accuracy.</li>
+            <li>Reviewed <strong>6+ feeder recommendation reports</strong> and models for design consistency and correct siting of protection and automation devices.</li>
+            <li>Analyzed interruption metrics and feeder performance, contributing to <strong>CEMI metric</strong> integration.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
 
     <footer class="footer">
       <small>© <span class="year"></span> Eiden O. Garcia Torres</small>
       <small>Electrical Engineer · Puerto Rico</small>
     </footer>
   </main>
-
-  <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('.year').forEach(function(el) {
-      el.textContent = new Date().getFullYear();
-    });
-    var btn = document.getElementById('nav-toggle');
-    var nav = document.getElementById('primary-nav');
-    if (!btn || !nav) return;
-    function closeNav() {
-      nav.classList.remove('is-open');
-      btn.setAttribute('aria-expanded', 'false');
-      btn.querySelectorAll('span').forEach(function(s) { s.style.transform = ''; s.style.opacity = ''; });
-    }
-    btn.addEventListener('click', function(e) {
-      e.stopPropagation();
-      var isOpen = nav.classList.toggle('is-open');
-      btn.setAttribute('aria-expanded', String(isOpen));
-      btn.querySelectorAll('span').forEach(function(s, i) {
-        if (isOpen) {
-          if (i === 0) s.style.transform = 'translateY(7px) rotate(45deg)';
-          if (i === 1) s.style.opacity = '0';
-          if (i === 2) s.style.transform = 'translateY(-7px) rotate(-45deg)';
-        } else { s.style.transform = ''; s.style.opacity = ''; }
-      });
-    });
-    nav.querySelectorAll('a').forEach(function(link) { link.addEventListener('click', closeNav); });
-    document.addEventListener('click', function(e) {
-      if (!nav.contains(e.target) && !btn.contains(e.target)) closeNav();
-    });
-  });
-  </script>
 </body>
 </html>

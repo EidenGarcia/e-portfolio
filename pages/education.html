@@ -4,115 +4,92 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Education — Eiden Garcia</title>
+  <meta name="description" content="Electrical Engineering (Power &amp; Systems), Cum Laude, University of Puerto Rico at Mayagüez." />
+  <meta name="theme-color" content="#12362f" />
+  <link rel="canonical" href="https://eidenogarcia.com/pages/education.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Education — Eiden Garcia" />
+  <meta property="og:description" content="Electrical Engineering (Power &amp; Systems), Cum Laude, University of Puerto Rico at Mayagüez." />
+  <meta property="og:url" content="https://eidenogarcia.com/pages/education.html" />
+  <meta property="og:image" content="https://eidenogarcia.com/assets/profile.jpg" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
+  <script src="../site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
+
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="../index.html" aria-label="Home">
-        <div class="brand-mark"><span class="brand-mark-text">EG</span></div>
+      <a class="brand" href="../index.html" aria-label="Eiden Garcia, home">
+        <span class="brand-mark" aria-hidden="true">EG</span>
         <span class="brand-title">Eiden Garcia</span>
       </a>
-      <button class="nav-toggle-label" id="nav-toggle"
-        aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
+      <button class="nav-toggle" id="nav-toggle" type="button"
+        aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav" id="primary-nav" aria-label="Primary">
-        <a class="nav-link " href="../index.html">About</a>
-        <a class="nav-link is-active" href="education.html">Education</a>
-        <details class="nav-details">
-          <summary class="nav-link ">Experience ▾</summary>
-          <div class="nav-dropdown">
-            <a class="nav-dropdown-link " href="experience-professional.html">Professional</a>
-            <a class="nav-dropdown-link " href="experience-academic.html">Academic</a>
-            <a class="nav-dropdown-link " href="experience-publications.html">Publications</a>
+        <a class="nav-link" href="../index.html">About</a>
+        <div class="nav-group">
+          <button class="nav-link" id="exp-toggle" type="button" aria-expanded="false" aria-controls="exp-links">Experience <span class="chev" aria-hidden="true"></span></button>
+          <div class="nav-sub" id="exp-links">
+            <a class="nav-link" href="experience-professional.html">Professional</a>
+            <a class="nav-link" href="experience-academic.html">Academic</a>
+            <a class="nav-link" href="experience-publications.html">Publications</a>
           </div>
-        </details>
-        <a class="nav-link " href="awards.html">Awards</a>
-        <a class="nav-link " href="certifications.html">Certifications</a>
-        <a class="nav-link " href="organizations.html">Organizations</a>
+        </div>
+        <a class="nav-link is-active" aria-current="page" href="education.html">Education</a>
+        <a class="nav-link" href="certifications.html">Certifications</a>
+        <a class="nav-link" href="organizations.html">Organizations</a>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="container edu-page">
-    <section class="page-head">
-      <p class="page-eyebrow">ePortfolio</p>
+  <main id="main" class="container">
+    <div class="page-head">
       <h1 class="page-title">Education</h1>
-    </section>
-    <section class="card">
-      <div class="edu-grid-cards">
+    </div>
 
-        <!-- CARD 1: UPRB -->
-        <article class="edu-card2">
-          <img class="edu-img" src="../assets/education-bayamon.png" alt="University of Puerto Rico at Bayamón seal" />
-          <div class="edu-body">
-            <h2 class="edu-title">B.S. in Electronics Engineering Technology (BSEET)</h2>
-            <p class="edu-meta"><strong>University of Puerto Rico at Bayamón</strong> · Aug 2018 – Dec 2019</p>
-            <p class="edu-text">Completed foundational coursework in electrical and electronic systems, including DC circuits and digital circuits with associated laboratory work. This program provided early hands-on exposure to electrical concepts, instrumentation, and practical problem-solving, strengthening my technical intuition and troubleshooting skills.</p>
-            <p class="edu-text">After gaining this applied foundation, I transitioned to the Electrical Engineering program to pursue deeper theoretical and system-level understanding. The combination of applied and analytical training continues to inform my approach to field diagnostics, commissioning activities, and engineering decision-making.</p>
+    <div class="stack">
+      <article class="card">
+        <div class="edu-head">
+          <img class="edu-img" src="../assets/education-mayaguez.webp" alt="University of Puerto Rico at Mayagüez seal" width="320" height="320" />
+          <div>
+            <h2 class="card-title">B.S. in Electrical Engineering (Power &amp; Systems), Cum Laude</h2>
+            <p class="meta"><strong>University of Puerto Rico at Mayagüez</strong> · Dec 2019 – Dec 2024</p>
           </div>
-        </article>
-
-        <!-- CARD 2: UPRM -->
-        <article class="edu-card2">
-          <img class="edu-img" src="../assets/education-mayaguez.png" alt="University of Puerto Rico at Mayagüez seal" />
-          <div class="edu-body">
-            <h2 class="edu-title">B.S. in Electrical Engineering (Power &amp; Systems), Cum Laude</h2>
-            <p class="edu-meta"><strong>University of Puerto Rico at Mayagüez</strong> · Dec 2019 – Dec 2024</p>
+        </div>
             <p class="edu-text">Completed a concentration in Power &amp; Systems with emphasis on power system analysis, protection and coordination, and transmission and distribution systems. Upper-level coursework included Power Systems Analysis, Power Electronics, Transmission &amp; Distribution, and advanced circuit analysis, providing a rigorous foundation for modeling, fault analysis, protection coordination, and reliability evaluation in distribution networks.</p>
             <p class="edu-text">This academic training directly supports my professional work in grid automation and reliability, where I apply power system fundamentals to feeder modeling, protection studies, and evaluation of cost-effective reliability improvements. Graduated <strong>Cum Laude</strong>.</p>
-            <h3 class="edu-subhead" style="margin-top:16px;">Minors</h3>
-            <p class="edu-meta"><strong>University of Puerto Rico at Mayagüez</strong></p>
-            <ul class="edu-list2">
+            <h3 class="edu-subhead">Minors</h3>
+            <ul class="bullets">
               <li><strong>Project Management</strong> — Applied to planning, prioritizing, and communicating engineering work within multi-stakeholder infrastructure projects, supporting structured decision-making and schedule-driven execution.</li>
               <li><strong>Integrated Practice in Construction Engineering &amp; Architecture</strong> — Enhanced understanding of constructability, field constraints, and coordination with crews and infrastructure stakeholders in real-world deployment environments.</li>
               <li><strong>Applied &amp; Professional Ethics</strong> — Informed engineering judgment with respect to safety, public impact, and the long-term consequences of reliability and infrastructure decisions.</li>
             </ul>
-          </div>
-        </article>
+      </article>
 
-      </div>
-    </section>
+      <article class="card">
+        <div class="edu-head">
+          <img class="edu-img" src="../assets/education-bayamon.webp" alt="University of Puerto Rico at Bayamón seal" width="320" height="320" />
+          <div>
+            <h2 class="card-title">B.S. in Electronics Engineering Technology (BSEET)</h2>
+            <p class="meta"><strong>University of Puerto Rico at Bayamón</strong> · Aug 2018 – Dec 2019</p>
+          </div>
+        </div>
+            <p class="edu-text">Completed foundational coursework in electrical and electronic systems, including DC circuits and digital circuits with associated laboratory work. This program provided early hands-on exposure to electrical concepts, instrumentation, and practical problem-solving, strengthening my technical intuition and troubleshooting skills.</p>
+            <p class="edu-text">After gaining this applied foundation, I transitioned to the Electrical Engineering program to pursue deeper theoretical and system-level understanding. The combination of applied and analytical training continues to inform my approach to field diagnostics, commissioning activities, and engineering decision-making.</p>
+      </article>
+    </div>
+
     <footer class="footer">
       <small>© <span class="year"></span> Eiden O. Garcia Torres</small>
       <small>Electrical Engineer · Puerto Rico</small>
     </footer>
   </main>
-  <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('.year').forEach(function(el) {
-      el.textContent = new Date().getFullYear();
-    });
-    var btn = document.getElementById('nav-toggle');
-    var nav = document.getElementById('primary-nav');
-    if (!btn || !nav) return;
-    function closeNav() {
-      nav.classList.remove('is-open');
-      btn.setAttribute('aria-expanded', 'false');
-      btn.querySelectorAll('span').forEach(function(s) { s.style.transform = ''; s.style.opacity = ''; });
-    }
-    btn.addEventListener('click', function(e) {
-      e.stopPropagation();
-      var isOpen = nav.classList.toggle('is-open');
-      btn.setAttribute('aria-expanded', String(isOpen));
-      btn.querySelectorAll('span').forEach(function(s, i) {
-        if (isOpen) {
-          if (i === 0) s.style.transform = 'translateY(7px) rotate(45deg)';
-          if (i === 1) s.style.opacity = '0';
-          if (i === 2) s.style.transform = 'translateY(-7px) rotate(-45deg)';
-        } else { s.style.transform = ''; s.style.opacity = ''; }
-      });
-    });
-    nav.querySelectorAll('a').forEach(function(link) { link.addEventListener('click', closeNav); });
-    document.addEventListener('click', function(e) {
-      if (!nav.contains(e.target) && !btn.contains(e.target)) closeNav();
-    });
-  });
-</script>
 </body>
 </html>
