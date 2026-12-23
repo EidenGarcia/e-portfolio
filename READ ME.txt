@@ -1,0 +1,4 @@
+1 Upload to website   Drag what is inside to GitHub: index.html and the pages folder.
+2 Brand kit           LinkedIn banner, logos, monogram, email signature, color and font guide.
+3 Old copies          Duplicates and earlier versions. Not needed.
+e-portfolio           The full website. Do not rename or move this folder.
